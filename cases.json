@@ -1,0 +1,9 @@
+[
+  {"name":"sum four terms","file":"sum.asm","input":"","output":"10\n"},
+  {"name":"odd input","file":"parity.asm","input":"13\n","output":"1\n"},
+  {"name":"even input","file":"parity.asm","input":"12\n","output":"0\n"},
+  {"name":"wrap at 255","file":"wrap.asm","input":"","output":"255\n0\n","hex":"01ff0c0004010c000000"},
+  {"name":"negative literal","source":"SET -1","error":"line 1: expected byte 0..255"},
+  {"name":"unresolved label","source":"JMP missing","error":"line 1: undefined label missing"},
+  {"name":"invalid input","file":"parity.asm","input":"256\n","error":"pc 0: expected input byte 0..255"}
+]

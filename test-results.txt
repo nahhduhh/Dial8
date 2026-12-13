@@ -1,0 +1,17 @@
+test_address_255 (test_dial8.DialTests.test_address_255) ... ok
+test_all_opcodes (test_dial8.DialTests.test_all_opcodes) ... ok
+test_assembly_errors (test_dial8.DialTests.test_assembly_errors) ... ok
+test_binary_fields (test_dial8.DialTests.test_binary_fields) ... ok
+test_binary_length (test_dial8.DialTests.test_binary_length) ... ok
+test_branch_paths (test_dial8.DialTests.test_branch_paths) ... ok
+test_fallthrough (test_dial8.DialTests.test_fallthrough) ... ok
+test_last_instruction (test_dial8.DialTests.test_last_instruction) ... ok
+test_logic (test_dial8.DialTests.test_logic) ... ok
+test_loop_limit (test_dial8.DialTests.test_loop_limit) ... ok
+test_missing_input (test_dial8.DialTests.test_missing_input) ... ok
+test_negative_wrap (test_dial8.DialTests.test_negative_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
