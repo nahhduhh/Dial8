@@ -70,4 +70,4 @@ cases.json records expected results independently of the simulator. check_cases.
 
     python check_cases.py ../prototype/dial8.py
 
-Sources and collaboration: Requirements came from the supplied Modules 14–15 assignment. OpenAI ChatGPT (Codex) generated this proposed ISA, documentation, code, examples and tests. No third-party simulator code was incorporated.
+Sources and collaboration: Requirements came from the supplied Modules 14–15 assignment. OpenAI ChatGPT (Codex) assisted in brainstorming this proposed ISA, documentation, code, examples and tests. No third-party simulator code was incorporated.
